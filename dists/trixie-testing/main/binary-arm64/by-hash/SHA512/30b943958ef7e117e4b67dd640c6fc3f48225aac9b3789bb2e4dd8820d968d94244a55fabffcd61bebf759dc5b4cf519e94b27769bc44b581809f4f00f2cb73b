@@ -98,6 +98,46 @@ Package: handtop
 Priority: optional
 Section: metapackages
 Installed-Size: 1
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Depends: handtop-core (= 0.6.3), handtop-desktop (= 0.6.3), handtop-video (= 0.6.3), handtop-profiles (= 0.6.3), handtop-keyring, handtop-platform (= 0.6.3)
+Filename: pool/main/h/handtop/handtop_0.6.3_all.deb
+Size: 1124
+MD5sum: ca135d74d71b8bf453c5bdd21aa5fddf
+SHA1: 7b767f7a6f846f3318afb5b5f87670695b1fb296
+SHA256: 9eca6339038f1ab54774abfe9b1650887c87acb50ffb0f8d0c4ebc786fe04786
+SHA512: a2a48ebc3f794640fe61d82cc96ef6be2e57ff071606d4afc9cd6fe643c5d99a58f44361a566250fb180d4308f0cbe1a202fd50742571d0bd029911481ce919b
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  After installing, open Update and check again for the latest release. Updates now come from Handtop's own address, and the Display app changes nothing until you apply it. Updates come from apt.handtop.org Debian security updates for passwd and wpasupplicant Known limit — edited sources and a held keyring can keep a card on the old archive Moving from v0.4.0 or v0.4.1 Display app: nothing changes until you apply it Fixes Downloads Handtop moved to the Handtop organization on GitHub Test required models
+Handtop-Release: 0.6.3
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Depends: handtop-core (= 0.6.2), handtop-desktop (= 0.6.2), handtop-video (= 0.6.2), handtop-profiles (= 0.6.2), handtop-keyring, handtop-platform (= 0.6.2)
+Filename: pool/main/h/handtop/handtop_0.6.2_all.deb
+Size: 1032
+MD5sum: d0fa48b256d5b2af1bddb5c991076bea
+SHA1: 76c1a3296bf4a7fbb625e0b7d7eae2b79f47c989
+SHA256: b8c8a40bc1120c21ec157d431e051e7604e3ad746bcdbfe8029d4e81f347bfc1
+SHA512: 3c241124e584c9bc4b3218ecae32c3669693e3e37fa0aa8ef01c2ebb09d19333a402fe731b6db885d965fef506bab69a668ac5c0f6ac2fa4b5ecbe234a6d18b0
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Bluetooth headphones get sound, wallpapers fit every screen, home folders with things to try, Doom, and clearer screens while an update installs. Bluetooth headphones and speakers play sound Wallpapers fit each screen New: home folders Things to try, on new images New: Doom Update: clearer screens while installing Fixes Test required models Known limits
+Handtop-Release: 0.6.2
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
 Version: 0.6.1
@@ -172,6 +212,46 @@ Description: Handtop desktop for handheld consoles
  Metapackage: everything Handtop installs on top of Debian.
 Handtop-Changes:  Updates without reflashing: Handtop now updates itself from Apps → Update, and v0.4.0 / v0.4.1 cards can move over with one command. New: Update app Updates survive power cuts Going back Your changes are kept Moving a v0.4.0 or v0.4.1 card over Stable and Testing Video decoding is now an update like any other Some fixes still need a new image: the boot partition (kernel, U-Boot, device tree) is never... Known limits
 Handtop-Release: 0.5.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-core
+Priority: optional
+Section: misc
+Installed-Size: 1363
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: arm64
+Version: 0.6.3
+Depends: systemd-timesyncd, libpam-systemd, dbus-user-session, polkitd, sudo, bash-completion, less, nano, micro, htop, git, curl, wget, xz-utils, unzip, file, usbutils, evtest, alsa-utils, rfkill, iw, wireless-regdb, zram-tools, openssh-server, openssh-client, tmux, mosh, network-manager, wpasupplicant, bluez, python3, python3-venv, pipx, python3-evdev, python3-dbus, cloud-guest-utils
+Filename: pool/main/h/handtop-core/handtop-core_0.6.3_arm64.deb
+Size: 272116
+MD5sum: 5f5084149f82a9d47fd2c62aec30c29a
+SHA1: 2d4ada62dc11b7ab69b4149e431260137e265d24
+SHA256: c122f7990ac231fa7126d1c946e4df665ac1ec4fb47b51765f91ba46c3cd5485
+SHA512: 1e2fc9adc6644d801a4ea4b5c885605a27048947534e6a1642be95a04f1685f5a0ac07bec3d0a97922fb8f0e01a19abe99a1ea9dc97d581d3ead3458d5f96e92
+Description: Handtop: input daemon, Controls, system services and helpers
+ Hardware-facing part of Handtop for H700 handhelds: the input daemon and its
+ Controls app, hardware set-up, panel and Bluetooth checks, External Controller
+ services, session scripts, udev rules, sudoers and polkit rules.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-core
+Priority: optional
+Section: misc
+Installed-Size: 1348
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.2
+Depends: systemd-timesyncd, libpam-systemd, dbus-user-session, polkitd, sudo, bash-completion, less, nano, micro, htop, git, curl, wget, xz-utils, unzip, file, usbutils, evtest, alsa-utils, rfkill, iw, wireless-regdb, zram-tools, openssh-server, openssh-client, tmux, mosh, network-manager, wpasupplicant, bluez, python3, python3-venv, pipx, python3-evdev, python3-dbus, cloud-guest-utils
+Filename: pool/main/h/handtop-core/handtop-core_0.6.2_arm64.deb
+Size: 268644
+MD5sum: 1376cc1365064a1f0a6edc5dc533cfd9
+SHA1: ecc7f0509d74e73d117b038ed740a358d2a4bfe9
+SHA256: 433b47f04d9d087fbc260fbb721b38e9202994392f5ef3f8d7fa276a5008c64f
+SHA512: 23d531c1ab651cd7b3d51b3d1491d0fa3e9e19929224ae83d9da18d8db330b2a62eac952096d46fbcf3240e60387ef575d23bbe8c1ebc974ea0bd10aa1600242
+Description: Handtop: input daemon, Controls, system services and helpers
+ Hardware-facing part of Handtop for H700 handhelds: the input daemon and its
+ Controls app, hardware set-up, panel and Bluetooth checks, External Controller
+ services, session scripts, udev rules, sudoers and polkit rules.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-core
@@ -252,6 +332,46 @@ Description: Handtop: input daemon, Controls, system services and helpers
  Hardware-facing part of Handtop for H700 handhelds: the input daemon and its
  Controls app, hardware set-up, panel and Bluetooth checks, External Controller
  services, session scripts, udev rules, sudoers and polkit rules.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-desktop
+Priority: optional
+Section: misc
+Installed-Size: 49899
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: arm64
+Version: 0.6.3
+Depends: handtop-core (= 0.6.3), libgl1-mesa-dri, libegl1, libgles2, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, pavucontrol, labwc, xwayland, waybar, wlogout, mako-notifier, swaybg, xdg-utils, xdg-user-dirs, shared-mime-info, desktop-file-utils, wl-clipboard, qrencode, wlrctl, grim, slurp, brightnessctl, swayidle, network-manager-gnome, lxpolkit, blueman, foot, thunar, udisks2, gvfs, exfatprogs, dosfstools, eject, mousepad, chromium, ristretto, tumbler, imv, qpdfview, mpv, python3-mpv, libva2, libva-drm2, xarchiver, adwaita-icon-theme, fonts-noto-core, fonts-noto-cjk, fonts-noto-color-emoji, kanshi, wlr-randr, wlopm, libglib2.0-bin, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, libnotify-bin
+Filename: pool/main/h/handtop-desktop/handtop-desktop_0.6.3_arm64.deb
+Size: 9087772
+MD5sum: 09b76774e4013b735347ed0fad43cbfe
+SHA1: c1ff5d2104a3a2715f135bee8cbef22fc297f391
+SHA256: 7b1dbdf42008ee350eba8bec82d935bafb3417ecfc6849d7f1837418a83e8e1e
+SHA512: 95166135024a469f66595243ac86b7e8c5486c7a2a5e3c1b036be94a235e8086551cebeea3ad09c37b3e1824b271fe14924e444640d1fb22a1a218fa3132f79e
+Description: Handtop: desktop look, themes and apps
+ The Handtop desktop: labwc, Waybar, drawer and power-menu configuration, the theme
+ system and nine built-in themes, icons and cursors, the media apps, the
+ volume and brightness bar, the boot screen and nwg-drawer.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-desktop
+Priority: optional
+Section: misc
+Installed-Size: 49895
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.2
+Depends: handtop-core (= 0.6.2), libgl1-mesa-dri, libegl1, libgles2, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, pavucontrol, labwc, xwayland, waybar, wlogout, mako-notifier, swaybg, xdg-utils, xdg-user-dirs, shared-mime-info, desktop-file-utils, wl-clipboard, qrencode, wlrctl, grim, slurp, brightnessctl, swayidle, network-manager-gnome, lxpolkit, blueman, foot, thunar, udisks2, gvfs, exfatprogs, dosfstools, eject, mousepad, chromium, ristretto, tumbler, imv, qpdfview, mpv, python3-mpv, libva2, libva-drm2, xarchiver, adwaita-icon-theme, fonts-noto-core, fonts-noto-cjk, fonts-noto-color-emoji, kanshi, wlr-randr, wlopm, libglib2.0-bin, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, libnotify-bin
+Filename: pool/main/h/handtop-desktop/handtop-desktop_0.6.2_arm64.deb
+Size: 9095836
+MD5sum: 457b96c0799fb805e55c31f02c608292
+SHA1: a037a7e46ce73a3bc7be69e82667553f223af61a
+SHA256: 501c6967a245e5d503b5ddf92d44f9cbf99283a2995cc3b631a0d4727ab8af16
+SHA512: c37594466b0be1e5bdd6674f473eb157299bbded037f362a3693a1b12f151ef8c33af8bf5f5d0ad10e5b39e42b195685f0cab1f727ef53337276aa0b094df05e
+Description: Handtop: desktop look, themes and apps
+ The Handtop desktop: labwc, Waybar, drawer and power-menu configuration, the theme
+ system and nine built-in themes, icons and cursors, the media apps, the
+ volume and brightness bar, the boot screen and nwg-drawer.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-desktop
@@ -338,6 +458,44 @@ Package: handtop-keyring
 Priority: optional
 Section: misc
 Installed-Size: 3
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: arm64
+Version: 0.6.3
+Filename: pool/main/h/handtop-keyring/handtop-keyring_0.6.3_arm64.deb
+Size: 2524
+MD5sum: 71c0044bbde1c0a3494c6b4cc2dd580f
+SHA1: 00748a79865b8912a250a3ee866461c1d8e8b453
+SHA256: de59546cc812a7d4ba47c3660ede8be852e7898e25e7da7193332fd9240a2b69
+SHA512: 4d3da5539adec9e00a3409a4720a887dc7a9a5f9a44d3a13e3deac14eb88c7cc7ac327ac49110958a515cd8bb68ffe857dc13bf428a6ee3677e2a6503dcc3662
+Description: Handtop: archive key, package source and FFmpeg pin
+ The public key Handtop's package archive is signed with, the source entry for
+ https://apt.handtop.org and the pin that keeps Handtop's FFmpeg
+ build (and Handtop's packages) ahead of Debian's.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-keyring
+Priority: optional
+Section: misc
+Installed-Size: 3
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.2
+Filename: pool/main/h/handtop-keyring/handtop-keyring_0.6.2_arm64.deb
+Size: 2540
+MD5sum: 11d943535c04ab2eed3d5f437de52018
+SHA1: 3f4f63d4be248b9b7c3f9990736ce7bbacba1879
+SHA256: b61e07136e1bec1ea37f3182fd66038d97bc096cecba47eca917bbf69d26ae45
+SHA512: 71fdbce097fc432e1a58ec216d9be8cef0d29e8affab86d443e4e8eac64adc56a6e312f5d11482156f9b19688677d39e16cfc81b3383c6ee3e7b74aa201a056d
+Description: Handtop: archive key, package source and FFmpeg pin
+ The public key Handtop's package archive is signed with, the source entry for
+ https://junsulee119.github.io/handtop-apt and the pin that keeps Handtop's FFmpeg
+ build (and Handtop's packages) ahead of Debian's.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-keyring
+Priority: optional
+Section: misc
+Installed-Size: 3
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
 Version: 0.6.1
@@ -408,6 +566,48 @@ Description: Handtop: archive key, package source and FFmpeg pin
  The public key Handtop's package archive is signed with, the source entry for
  https://junsulee119.github.io/handtop-apt and the pin that keeps Handtop's FFmpeg
  build (and Handtop's packages) ahead of Debian's.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-modules-h700-7.2.0
+Priority: optional
+Section: kernel
+Installed-Size: 235
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: arm64
+Version: 0.6.3
+Filename: pool/main/h/handtop-modules-h700-7.2.0/handtop-modules-h700-7.2.0_0.6.3_arm64.deb
+Size: 63260
+MD5sum: 051d0fce9d26c412be2f58f80c36d98e
+SHA1: b01048de67d72032a4f91f1b8b4a461d52de6f83
+SHA256: 57bbc33af6a40b6123c0afd9f5c7e5e869116413a94a6a6726a5dc2c71ce9639
+SHA512: f33431b0f1cc0037a0960ad4f082886d7f0c5c02bd6f22601f64f23168d408bd332724c7905ae70c87f513c41344c5e408454f12db3f81d369ca682abe06a4b3
+Description: Handtop: kernel modules for ROCKNIX's H700 kernel 7.2.0
+ Video decoder (Cedrus, VP9 helper), wired Xbox 360 controller function, uhid for
+ Bluetooth LE input, and the gamepad driver with Handtop's vibration fix, built for
+ kernel 7.2.0 (KERNEL sha256 a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3).
+Handtop-Kernel-Release: 7.2.0
+Handtop-Kernel-Sha256: a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-modules-h700-7.2.0
+Priority: optional
+Section: kernel
+Installed-Size: 235
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.2
+Filename: pool/main/h/handtop-modules-h700-7.2.0/handtop-modules-h700-7.2.0_0.6.2_arm64.deb
+Size: 63380
+MD5sum: 53ad24e8172c7df63b47e62e2a2cfba0
+SHA1: 8ef7667dc46489490a77e633d454b4e81a2b8392
+SHA256: fb1af07d4ac20a697dcb1a3d0c6d35c518db4107a867459608c262514c5e5b53
+SHA512: 2eb68ddc650675c592d49ff0468befc199ff556fa37ada61f8003272b82bd64a8a11c08e533cc8c29ad360ebc4f0bfb077dca4fb6ae059829226f35fa5be7c5e
+Description: Handtop: kernel modules for ROCKNIX's H700 kernel 7.2.0
+ Video decoder (Cedrus, VP9 helper), wired Xbox 360 controller function, uhid for
+ Bluetooth LE input, and the gamepad driver with Handtop's vibration fix, built for
+ kernel 7.2.0 (KERNEL sha256 a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3).
+Handtop-Kernel-Release: 7.2.0
+Handtop-Kernel-Sha256: a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-modules-h700-7.2.0
@@ -498,6 +698,46 @@ Package: handtop-platform-h700
 Priority: optional
 Section: metapackages
 Installed-Size: 1
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Provides: handtop-platform (= 0.6.3)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.3)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.3_all.deb
+Size: 820
+MD5sum: 4cbf559d014c7c15cb7d77e02154f0ac
+SHA1: f93cd7e6a3ba52b19bc3e7a9a2d850f03c8acf24
+SHA256: 5a788a5f3b60f57b358387f0d06a46f0bdc9b6b5551decd4fcfee11eb9f1649d
+SHA512: 1a000df7306dd9030bfeacae6441ad2d138db6b6c434b0eeb40f7b9bf92dc85fdd4f40aa37b009d0f20239eaf131605860997f9361654ee9a03ada56624c552a
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Provides: handtop-platform (= 0.6.2)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.2)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.2_all.deb
+Size: 828
+MD5sum: d9094c1838c222b8bb62433bb1c4dd95
+SHA1: e27fb870ff4eff3e6cefe253bd221f8c2140aeb8
+SHA256: 2ee1454781e77b031df789b769618c87c44c228017bb9457668674114fd0ff31
+SHA512: bff4375a7a7547e8220e0a8487fdfe7f8ed08e29db38b3d62445849f406e1bb4fd0cbd87062aa4870b4b83c4176fecabbc53a0fb6f743354002a5aa464dac436
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
 Version: 0.6.1
@@ -574,6 +814,44 @@ Package: handtop-profiles
 Priority: optional
 Section: misc
 Installed-Size: 39
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.3_all.deb
+Size: 11012
+MD5sum: 590d2660e3bb19e863b124069d81e095
+SHA1: 8976254ba95e4034b578403e4957567463b36524
+SHA256: 80f72211ada593058c33a24f582fc1dd87a9625303555b316e235949a26ea41e
+SHA512: 37d027de9588c0f4bfc0f063a2b9f57ef51e54f023b9cd0eda30d0960d583a5252face8c106d0702c9e841a334a9819b6abd66a3575cac5b9c79ccedd3e46dde
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.2_all.deb
+Size: 11016
+MD5sum: c1d7462994960ec3afa8ce681968654a
+SHA1: 9d36a54d3ad1e84ee560fee96e47a21cd56a0a38
+SHA256: 7a07bcb14490a1895813b539bb2ee06624aecd0b3495088ab055e2179f8b6a0d
+SHA512: 7a6dd18f5fe82f2bfe2d63a4ac543485c9bf9ed9085d52054972560deff17e309bb0f0d7ef7972ec7609ee8314693adf36bd39037c37b4b9976be622256bf7e4
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
 Version: 0.6.1
@@ -606,6 +884,44 @@ SHA512: 535ac341440900aace0be72550f1a9e33ad7bdf5880b90cc1677ceaea474bf79373e4555
 Description: Handtop: platform and model profiles
  Platform and model descriptions for Handtop handhelds, with the Python
  profile reader and command-line interface.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-video
+Priority: optional
+Section: misc
+Installed-Size: 861
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: arm64
+Version: 0.6.3
+Depends: libva2, libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavdevice61 (= 7:7.1.6-0+deb13u1+handtop1), libavfilter10 (= 7:7.1.6-0+deb13u1+handtop1), libavformat61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libpostproc58 (= 7:7.1.6-0+deb13u1+handtop1), libswresample5 (= 7:7.1.6-0+deb13u1+handtop1), libswscale8 (= 7:7.1.6-0+deb13u1+handtop1), ffmpeg (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/h/handtop-video/handtop-video_0.6.3_arm64.deb
+Size: 260224
+MD5sum: 86d623b566308a7dc5b445b17a8e3d84
+SHA1: 4186566e1ebadc5fc56ada92ed75830ab6e05b4e
+SHA256: 99dd826586852e5ae3cae3b76fff42dff69a05cf8a08d95da2272232396941a2
+SHA512: 44fdab28fcfda1392dfa266e71bb4931f1892e5765dabc82ee5a644566fc1a4cacf12813dcac6b6b4f3f52a5be91713a743f24f971445d745850cf91902dad86
+Description: Handtop: hardware video decoding
+ The VA-API driver for Allwinner's video engine (v4l2-request) and the exact
+ FFmpeg build with the V4L2 request API decoders that Handtop was tested with.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-video
+Priority: optional
+Section: misc
+Installed-Size: 861
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.2
+Depends: libva2, libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavdevice61 (= 7:7.1.6-0+deb13u1+handtop1), libavfilter10 (= 7:7.1.6-0+deb13u1+handtop1), libavformat61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libpostproc58 (= 7:7.1.6-0+deb13u1+handtop1), libswresample5 (= 7:7.1.6-0+deb13u1+handtop1), libswscale8 (= 7:7.1.6-0+deb13u1+handtop1), ffmpeg (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/h/handtop-video/handtop-video_0.6.2_arm64.deb
+Size: 259820
+MD5sum: d1e084a88b47ddba3283d3c1ecdde024
+SHA1: ed194b16a547cf7e1ee1052479d77c54e6677c0c
+SHA256: 78eec04e961ecd8a4d327998a55c3cf9f717355e2e7bd0afcabe6308d128ec71
+SHA512: d7c8d9f39fda082ed46299349ceb723c766c5c9930590f9547a770996e4ec16c57b8ca7c38db7272d0436a71b9320332f713ca10251c7b3921fd408486868068
+Description: Handtop: hardware video decoding
+ The VA-API driver for Allwinner's video engine (v4l2-request) and the exact
+ FFmpeg build with the V4L2 request API decoders that Handtop was tested with.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-video

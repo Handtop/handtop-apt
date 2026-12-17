@@ -2,6 +2,46 @@ Package: handtop
 Priority: optional
 Section: metapackages
 Installed-Size: 1
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Depends: handtop-core (= 0.6.3), handtop-desktop (= 0.6.3), handtop-video (= 0.6.3), handtop-profiles (= 0.6.3), handtop-keyring, handtop-platform (= 0.6.3)
+Filename: pool/main/h/handtop/handtop_0.6.3_all.deb
+Size: 1124
+MD5sum: ca135d74d71b8bf453c5bdd21aa5fddf
+SHA1: 7b767f7a6f846f3318afb5b5f87670695b1fb296
+SHA256: 9eca6339038f1ab54774abfe9b1650887c87acb50ffb0f8d0c4ebc786fe04786
+SHA512: a2a48ebc3f794640fe61d82cc96ef6be2e57ff071606d4afc9cd6fe643c5d99a58f44361a566250fb180d4308f0cbe1a202fd50742571d0bd029911481ce919b
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  After installing, open Update and check again for the latest release. Updates now come from Handtop's own address, and the Display app changes nothing until you apply it. Updates come from apt.handtop.org Debian security updates for passwd and wpasupplicant Known limit — edited sources and a held keyring can keep a card on the old archive Moving from v0.4.0 or v0.4.1 Display app: nothing changes until you apply it Fixes Downloads Handtop moved to the Handtop organization on GitHub Test required models
+Handtop-Release: 0.6.3
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Depends: handtop-core (= 0.6.2), handtop-desktop (= 0.6.2), handtop-video (= 0.6.2), handtop-profiles (= 0.6.2), handtop-keyring, handtop-platform (= 0.6.2)
+Filename: pool/main/h/handtop/handtop_0.6.2_all.deb
+Size: 1032
+MD5sum: d0fa48b256d5b2af1bddb5c991076bea
+SHA1: 76c1a3296bf4a7fbb625e0b7d7eae2b79f47c989
+SHA256: b8c8a40bc1120c21ec157d431e051e7604e3ad746bcdbfe8029d4e81f347bfc1
+SHA512: 3c241124e584c9bc4b3218ecae32c3669693e3e37fa0aa8ef01c2ebb09d19333a402fe731b6db885d965fef506bab69a668ac5c0f6ac2fa4b5ecbe234a6d18b0
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Bluetooth headphones get sound, wallpapers fit every screen, home folders with things to try, Doom, and clearer screens while an update installs. Bluetooth headphones and speakers play sound Wallpapers fit each screen New: home folders Things to try, on new images New: Doom Update: clearer screens while installing Fixes Test required models Known limits
+Handtop-Release: 0.6.2
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
 Version: 0.6.1
@@ -82,6 +122,46 @@ Package: handtop-platform-h700
 Priority: optional
 Section: metapackages
 Installed-Size: 1
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Provides: handtop-platform (= 0.6.3)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.3)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.3_all.deb
+Size: 820
+MD5sum: 4cbf559d014c7c15cb7d77e02154f0ac
+SHA1: f93cd7e6a3ba52b19bc3e7a9a2d850f03c8acf24
+SHA256: 5a788a5f3b60f57b358387f0d06a46f0bdc9b6b5551decd4fcfee11eb9f1649d
+SHA512: 1a000df7306dd9030bfeacae6441ad2d138db6b6c434b0eeb40f7b9bf92dc85fdd4f40aa37b009d0f20239eaf131605860997f9361654ee9a03ada56624c552a
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Provides: handtop-platform (= 0.6.2)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.2)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.2_all.deb
+Size: 828
+MD5sum: d9094c1838c222b8bb62433bb1c4dd95
+SHA1: e27fb870ff4eff3e6cefe253bd221f8c2140aeb8
+SHA256: 2ee1454781e77b031df789b769618c87c44c228017bb9457668674114fd0ff31
+SHA512: bff4375a7a7547e8220e0a8487fdfe7f8ed08e29db38b3d62445849f406e1bb4fd0cbd87062aa4870b4b83c4176fecabbc53a0fb6f743354002a5aa464dac436
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
 Version: 0.6.1
@@ -152,6 +232,44 @@ SHA256: 8f347160b5e6dffc73d7e328611673ff41e56514568da0fe3e2fd5ea1d1ab9f4
 SHA512: ed91e463b57f13328a3bbbb26936828de5944fe9b1628a506e573237001d2f2ff47c570787acf5e7e1cfd21b016ddd9853798cf75cd704fbdb54fdcef3b3dec3
 Description: Handtop: Allwinner H700 platform
  Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/Handtop/handtop>
+Architecture: all
+Version: 0.6.3
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.3_all.deb
+Size: 11012
+MD5sum: 590d2660e3bb19e863b124069d81e095
+SHA1: 8976254ba95e4034b578403e4957567463b36524
+SHA256: 80f72211ada593058c33a24f582fc1dd87a9625303555b316e235949a26ea41e
+SHA512: 37d027de9588c0f4bfc0f063a2b9f57ef51e54f023b9cd0eda30d0960d583a5252face8c106d0702c9e841a334a9819b6abd66a3575cac5b9c79ccedd3e46dde
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/Handtop/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.2
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.2_all.deb
+Size: 11016
+MD5sum: c1d7462994960ec3afa8ce681968654a
+SHA1: 9d36a54d3ad1e84ee560fee96e47a21cd56a0a38
+SHA256: 7a07bcb14490a1895813b539bb2ee06624aecd0b3495088ab055e2179f8b6a0d
+SHA512: 7a6dd18f5fe82f2bfe2d63a4ac543485c9bf9ed9085d52054972560deff17e309bb0f0d7ef7972ec7609ee8314693adf36bd39037c37b4b9976be622256bf7e4
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-profiles
