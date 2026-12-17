@@ -1,0 +1,7 @@
+Origin: Handtop
+Label: Handtop
+Archive: trixie-bridge
+Suite: trixie-bridge
+Architecture: all
+Component: main
+Acquire-By-Hash: yes
